@@ -1,0 +1,26 @@
+# Virtual Environment
+venv/
+env/
+.venv
+
+# IDE
+.vscode/
+.idea/
+*.swp
+.DS_Store
+
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+
+# Data
+*.csv
+sample_data.csv
+
+# Cache
+.streamlit/
+.pytest_cache/
+
+# Logs
+*.log
